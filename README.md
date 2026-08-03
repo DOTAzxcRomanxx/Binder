@@ -31,10 +31,6 @@ Binder — мощный и простой инструмент на Python, ко
 
 ---
 
-## Скриншоты
-
-![Binder](https://raw.githubusercontent.com/DOTAzxcRomanxx/Binder/main/assets/screenshot.png)
-
 ---
 
 ## Технологии
