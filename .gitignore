@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.pyo
+build/
+dist/
+*.spec
+hotkeys.json
+.env
+*.egg-info/
